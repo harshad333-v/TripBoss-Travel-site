@@ -31,7 +31,6 @@ TripBoss-Travel-site/
 ├── blog.html
 ├── gallery.html
 ├── contact.html
-├── Form.html
 ├── css/
 ├── js/
 ├── images/
